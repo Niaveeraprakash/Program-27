@@ -1,0 +1,6 @@
+class Solution:
+    def findUnion(self, a, b):
+        # Use a set to store all distinct elements
+        union_set = set(a) | set(b)
+        # Convert set to list
+        return list(union_set)
